@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500" y="38" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold">Italy: CO₂ Emissions Per Capita (1990–2024)</text>
+<g stroke="#ddd" stroke-width="1"><path d="M90 100H940 M90 180H940 M90 260H940 M90 340H940 M90 420H940"/></g>
+<g fill="#333" font-family="Arial" font-size="14"><text x="65" y="425">5</text><text x="65" y="345">6</text><text x="65" y="265">7</text><text x="65" y="185">8</text><text x="90" y="485">1990</text><text x="330" y="485">2000</text><text x="570" y="485">2010</text><text x="810" y="485">2020</text><text x="920" y="485">2024</text><text x="500" y="535" text-anchor="middle">Year</text><text x="20" y="280" transform="rotate(-90 20 280)" text-anchor="middle">Tonnes CO₂ per person</text></g>
+<polyline fill="none" stroke="#2878b8" stroke-width="4" stroke-linejoin="round" points="90,126 115,127 140,127 165,138 190,149 215,115 240,120 265,113 290,96 315,90 340,84 365,84 390,75 415,54 440,51 465,54 490,64 515,76 540,97 565,173 590,162 615,179 640,208 665,254 690,280 715,264 740,268 765,274 790,278 815,290 840,338 865,293 890,288 915,324 940,338"/>
+</svg>
