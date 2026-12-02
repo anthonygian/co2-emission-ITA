@@ -1,0 +1,4 @@
+DATA NOTES
+The attached 1990-2024 annual series is CO2 emissions per capita (tonnes/person), based on Our World in Data / Global Carbon Budget. It is not total national emissions.
+Our World in Data reports France's total territorial CO2 emissions in 2024 as 261,342,320 tonnes (about 261.34 million tonnes), excluding land-use change.
+Do not combine this total figure with consumption-based emissions or total greenhouse-gas emissions.
