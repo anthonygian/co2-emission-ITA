@@ -1,59 +1,37 @@
 # France CO2 Emissions Analysis (1990-2024)
 
-**Country:** France  
-**Country code:** FRA  
-**Study period:** 1990-2024  
-**Indicator:** CO2 emissions per capita  
-**Data source:** Our World in Data (OWID), based on the Global Carbon Project
+**Country:** France (FRA)  
+**Indicator:** CO2 emissions per capita, tonnes per person  
+**Period:** 1990-2024  
+**Source:** Our World in Data / Global Carbon Budget
 
-## Introduction
-This project examines changes in France's carbon dioxide emissions per capita from 1990 to 2024. It presents the annual trend, year-to-year percentage changes, descriptive statistics, and an interpretation of the results.
+## Overview
+This project describes the annual trend in France's CO2 emissions per capita from 1990 through 2024. It includes the annual data, year-to-year percentage changes, summary statistics, a written interpretation, and an R script for reproducing the analysis and plots.
 
-The indicator is expressed in tonnes of CO2 per person. It represents territorial emissions from fossil fuels and industry, excluding land-use change. It is not the same as total greenhouse-gas emissions or a consumption-based carbon footprint.
+## Main findings
+- 35 annual observations.
+- 1990: 6.94 tonnes per person.
+- 2024: 3.93 tonnes per person.
+- Mean: 5.981 tonnes per person.
+- Standard deviation: 1.009 tonnes per person.
+- Maximum: 7.33 (1991); minimum: 3.93 (2024).
+- Change from 1990 to 2024: approximately -43.4%.
 
-## Data and methodology
-The annual observations were arranged chronologically. Descriptive statistics were calculated, and year-to-year percentage change was calculated as:
+## Repository contents
+- `data/france_co2_per_capita_1990_2024.csv`: annual per-capita observations and percentage changes.
+- `data/france_summary_statistics.csv`: descriptive statistics.
+- `data/data_notes.txt`: notes about the data's scope.
+- `scripts/analyze_co2.R`: R script to download the OWID dataset and generate analysis outputs.
+- `report/analysis_summary.md`: written report.
+- `figures/README.md` and `results/README.md`: instructions for generating outputs.
 
-`[(Current year value - Previous year value) / Previous year value] x 100`
+## Scope and limitations
+The supplied 1990-2024 series is per-capita CO2, not total national emissions. It represents territorial fossil-fuel and industry CO2 and excludes land-use change. It is not total greenhouse-gas emissions or a consumption-based footprint. Historical estimates may be revised. Percentage changes describe movement between years and do not prove causation.
 
-## Results
-The series contains 35 annual observations. France's CO2 emissions per capita declined from approximately **6.94 tonnes per person in 1990** to **3.93 tonnes per person in 2024**.
-
-See the `data/` folder for annual observations and summary statistics.
-
-## Figures
-### CO2 emissions per capita
-![France CO2 emissions per capita](figures/france_co2_per_capita.png)
-
-### Annual percentage change
-![Annual percentage change](figures/france_annual_percentage_change.png)
-
-## Discussion
-The series shows a long-term decline in France's CO2 emissions per capita. The value decreased from 6.94 tonnes per person in 1990 to 3.93 tonnes per person in 2024, a reduction of approximately 43.4%. The highest value in the supplied annual series was 7.33 tonnes per person in 1991, while the lowest was 3.93 tonnes per person in 2024.
-
-The trend was not perfectly steady; some years recorded increases compared with the previous year. These observations describe changes over time but do not establish their causes. Additional evidence would be needed to assess the influence of energy production, transport, industrial activity, and economic conditions.
-
-## Conclusion
-France's CO2 emissions per capita generally decreased between 1990 and 2024. The reduction over the study period indicates a substantial long-term decline in average territorial CO2 emissions per person, although annual fluctuations show that progress was not uniform.
-
-## Limitations
-- The analysis focuses on CO2 emissions per capita, not all greenhouse gases.
-- Per-capita values are national averages and do not show differences among individuals or sectors.
-- Historical estimates may be revised when the source dataset is updated.
-- Year-to-year percentage changes are descriptive and do not prove why emissions changed.
-- The per-capita series should not be confused with total national emissions.
-
-## Project files
-- `France_CO2_Emissions_Analysis.pdf` - report with figures, statistics, discussion, conclusion, and limitations.
-- `data/france_co2_per_capita_1990_2024.csv` - annual per-capita values and percentage changes.
-- `data/france_summary_statistics.csv` - descriptive statistics.
-- `data/data_notes.txt` - notes about the data and its scope.
-- `figures/` - PNG graphs.
+## Reproduce the analysis
+Run `scripts/analyze_co2.R` in RStudio with internet access. The script downloads the current OWID CO2 dataset and generates figures and results. Current source data may differ from the fixed annual series included here if OWID revises historical values.
 
 ## References
-- Our World in Data. [CO2 and Greenhouse Gas Emissions](https://ourworldindata.org/co2-and-greenhouse-gas-emissions).
-- Our World in Data. [CO2 emissions profile: France](https://ourworldindata.org/profile/co2/france).
-- Our World in Data. [CO2 dataset on GitHub](https://github.com/owid/co2-data).
-
----
-*Prepared as a country-level CO2 emissions analysis for France.*
+- Our World in Data, [CO2 and Greenhouse Gas Emissions](https://ourworldindata.org/co2-and-greenhouse-gas-emissions).
+- Our World in Data, [France CO2 profile](https://ourworldindata.org/profile/co2/france).
+- OWID CO2 dataset: https://github.com/owid/co2-data
