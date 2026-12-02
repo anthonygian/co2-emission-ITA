@@ -1,3 +1,5 @@
 # Figures
 
-Run `scripts/analyze_co2.R` from the repository root in RStudio to generate the PNG figures in this folder. The script generates annual total CO2 emissions, CO2 emissions per capita, and annual percentage change plots from the current OWID download.
+The Italy CO₂ emissions per-capita trend is provided as `italy_co2_per_capita.svg`.
+
+The PNG figures are included in the downloadable project archive. Run `scripts/analyze_co2.R` from the repository root in RStudio to regenerate PNG graphs from the included Italy CSV.
