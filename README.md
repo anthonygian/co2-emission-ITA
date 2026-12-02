@@ -1,45 +1,32 @@
-# France CO₂ Emissions Analysis (1990–2024)
+# Italy CO₂ Emissions Analysis (1990–2024)
 
-**Country:** France  
-**ISO-3 code:** FRA  
-**Indicator:** Territorial CO₂ emissions per capita (tonnes per person)  
-**Study period:** 1990–2024  
-**Data source:** Our World in Data (OWID), based on the Global Carbon Project's Global Carbon Budget
+**Country:** Italy | **ISO-3:** ITA | **Indicator:** territorial CO₂ emissions per capita (tonnes/person)
 
 ## Overview
-
-This project describes the annual trend in France's CO₂ emissions per capita from 1990 through 2024. It includes the annual observations, year-to-year percentage changes, descriptive statistics, an interpretation, and an R script for reproducing a related analysis.
+Annual trend analysis for Italy from 1990 through 2024, including descriptive statistics, graphs, and interpretation. Source: Our World in Data, based on the Global Carbon Project's Global Carbon Budget.
 
 ## Main findings
+- Observations: 35
+- Mean: 7.086 tonnes/person
+- Standard deviation: 1.181
+- 1990: 7.68; 2024: 5.03 tonnes/person
+- Maximum: 8.61 (2004)
+- Minimum: 5.02 (2020)
+- Change 1990–2024: −34.5%
 
-- **35** annual observations.
-- **1990:** 6.94 tonnes of CO₂ per person.
-- **2024:** 3.93 tonnes of CO₂ per person.
-- **Mean:** 5.981 tonnes per person.
-- **Standard deviation:** 1.009 tonnes per person.
-- **Maximum:** 7.33 tonnes per person (1991).
-- **Minimum:** 3.93 tonnes per person (2024).
-- **Change from 1990 to 2024:** approximately **−43.4%**.
+## Files
+- `data/italy_co2_per_capita_1990_2024.csv` — annual values and percentage changes.
+- `data/italy_summary_statistics.csv` — descriptive statistics.
+- `data/data_notes.txt` — source and scope notes.
+- `report/Italy_CO2_Emissions_Analysis.pdf` — formatted report (add the PDF manually if it is not yet visible).
+- `report/analysis_summary.md` — written summary.
+- `figures/italy_co2_per_capita.svg` — vector graph preview.
+- `figures/` — additional PNG graphs in the downloadable project archive.
 
-## Repository contents
-
-- `data/france_co2_per_capita_1990_2024.csv` — annual per-capita observations and percentage changes.
-- `data/france_summary_statistics.csv` — descriptive statistics.
-- `data/data_notes.txt` — data scope notes.
-- `report/analysis_summary.md` — written analysis, results, and limitations.
-- `scripts/analyze_co2.R` — R script for downloading OWID data and generating additional outputs.
-- `figures/` — figure files and notes.
-
-## Scope and limitations
-
-The 1990–2024 series in this repository is **CO₂ emissions per capita**, not total national emissions. It represents territorial fossil-fuel and industry CO₂ and excludes land-use change. It is not total greenhouse-gas emissions or a consumption-based carbon footprint. Historical estimates may be revised. Percentage changes describe movement between years and do not prove causation.
-
-## Reproduce the analysis
-
-Run `scripts/analyze_co2.R` in RStudio with internet access. The script downloads the current OWID CO₂ dataset and generates figures and results. Current source data may differ from the fixed annual per-capita series included here if OWID revises historical values.
+## Scope
+This is territorial fossil-fuel and industry CO₂ per capita, excluding land-use change. It is not total greenhouse-gas emissions or a consumption-based footprint. Historical estimates may be revised; descriptive changes do not establish causation.
 
 ## References
-
-- Our World in Data, [CO₂ and Greenhouse Gas Emissions](https://ourworldindata.org/co2-and-greenhouse-gas-emissions).
-- Our World in Data, [France CO₂ profile](https://ourworldindata.org/profile/co2/france).
-- Our World in Data, [CO₂ dataset on GitHub](https://github.com/owid/co2-data).
+- [Our World in Data: Italy CO₂ profile](https://ourworldindata.org/profile/co2/italy)
+- [CO₂ emissions per capita](https://ourworldindata.org/grapher/co-emissions-per-capita?country=ITA)
+- [OWID CO₂ dataset](https://github.com/owid/co2-data)
